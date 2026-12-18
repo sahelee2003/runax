@@ -1265,7 +1265,19 @@ html:not(.js-reveal) .section-header .eyebrow::after {
    Programs & Studies Section
    ========================================================================== */
 .programs-section {
-  background: var(--bg-light);
+  background: linear-gradient(135deg, #10153d 0%, #1c2666 52%, #8e1628 100%);
+}
+
+.programs-section .eyebrow {
+  color: var(--gold-bright);
+}
+
+.programs-section .section-title {
+  color: #ffffff;
+}
+
+.programs-section .section-sub {
+  color: rgba(255, 255, 255, 0.8);
 }
 
 .programs-grid {
@@ -1510,9 +1522,22 @@ html:not(.js-reveal) .section-header .eyebrow::after {
    Runax in Numbers
    ========================================================================== */
 .numbers-section {
-  background: var(--bg-light);
-  border-top: 1px solid var(--border-light);
-  border-bottom: 1px solid var(--border-light);
+  background: linear-gradient(135deg, #10153d 0%, #1c2666 52%, #8e1628 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.numbers-section .eyebrow {
+  color: var(--gold-bright);
+}
+
+.numbers-section .section-title {
+  color: #ffffff;
+}
+
+.numbers-cta .btn-crimson {
+  border-color: rgba(255, 255, 255, 0.22);
+  box-shadow: 0 12px 28px -8px rgba(4, 6, 24, 0.55);
 }
 
 .numbers-grid {
@@ -1536,14 +1561,14 @@ html:not(.js-reveal) .section-header .eyebrow::after {
   top: 18%;
   bottom: 18%;
   width: 1px;
-  background: #dfd2c0;
+  background: rgba(255, 255, 255, 0.22);
 }
 
 .number-value {
   font-family: var(--font-serif);
   font-size: clamp(2.4rem, 4vw, 3.4rem);
   font-weight: 600;
-  color: var(--navy);
+  color: #ffffff;
   line-height: 1.08;
   margin-bottom: 8px;
   font-variant-numeric: tabular-nums;
@@ -1551,7 +1576,7 @@ html:not(.js-reveal) .section-header .eyebrow::after {
 }
 
 .number-value.counting {
-  color: var(--crimson);
+  color: var(--gold-bright);
 }
 
 .number-value.counted {
@@ -1574,7 +1599,7 @@ html:not(.js-reveal) .section-header .eyebrow::after {
 
 .number-label {
   font-size: 1rem;
-  color: var(--text-body);
+  color: rgba(255, 255, 255, 0.8);
   font-weight: 500;
 }
 
@@ -1763,8 +1788,8 @@ html:not(.js-reveal) .section-header .eyebrow::after {
   background:
     radial-gradient(420px circle at var(--mx) var(--my), rgba(224, 179, 110, 0) 0%, transparent 60%) padding-box,
     linear-gradient(var(--card-bg), var(--card-bg)) padding-box,
-    linear-gradient(var(--border-light), var(--border-light)) border-box;
-  box-shadow: 0 1px 2px rgba(40, 28, 18, 0.04), 0 8px 24px -12px rgba(30, 24, 60, 0.12);
+    linear-gradient(rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.22)) border-box;
+  box-shadow: 0 20px 44px -16px rgba(4, 6, 24, 0.5);
 }
 
 .program-card:hover {
@@ -1840,9 +1865,26 @@ html:not(.js-reveal) .section-header .eyebrow::after {
    Our Associates + Infinite Animated Scroller
    ========================================================================== */
 .associates-section {
-  background: var(--bg-light);
-  border-top: 1px solid var(--border-light);
+  background: linear-gradient(135deg, #10153d 0%, #1c2666 52%, #8e1628 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
   padding-bottom: 0;
+}
+
+.associates-section .eyebrow {
+  color: var(--gold-bright);
+}
+
+.associates-section .section-title {
+  color: #ffffff;
+}
+
+.associates-section .body-text {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.associates-section .btn-crimson {
+  border-color: rgba(255, 255, 255, 0.22);
+  box-shadow: 0 12px 28px -8px rgba(4, 6, 24, 0.55);
 }
 
 .associates-grid {
@@ -1862,14 +1904,14 @@ html:not(.js-reveal) .section-header .eyebrow::after {
 .partner-badge {
   position: relative;
   background: var(--bg-white);
-  border: 1px solid var(--border-light);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: var(--radius-md);
   padding: 10px;
   display: flex;
   align-items: center;
   justify-content: center;
   min-height: 116px;
-  box-shadow: 0 2px 6px rgba(40, 28, 18, 0.04);
+  box-shadow: 0 12px 28px -10px rgba(4, 6, 24, 0.45);
   overflow: hidden;
   isolation: isolate;
   transition: transform 450ms var(--ease-out), border-color var(--transition), box-shadow 450ms var(--ease-out);
@@ -1915,9 +1957,9 @@ html:not(.js-reveal) .section-header .eyebrow::after {
 .marquee-wrapper {
   width: 100%;
   overflow: hidden;
-  border-top: 1px solid var(--border-light);
-  border-bottom: 1px solid var(--border-light);
-  background: var(--bg-white);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(10, 14, 42, 0.45);
   padding: 16px 0;
 }
 
@@ -1948,12 +1990,12 @@ html:not(.js-reveal) .section-header .eyebrow::after {
   align-items: center;
   gap: 8px;
   padding: 8px 18px;
-  background: var(--bg-light);
-  border: 1px solid var(--border-light);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 999px;
   font-size: 0.8rem;
   font-weight: 600;
-  color: var(--navy);
+  color: #ffffff;
   white-space: nowrap;
 }
 
@@ -2575,7 +2617,7 @@ html.js-reveal .reveal.is-visible {
   }
 
   .number-item:nth-child(-n+2) {
-    border-bottom: 1px solid #dfd2c0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.22);
   }
 
   .gallery-grid {
