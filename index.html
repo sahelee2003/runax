@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Runax Institute of Hotel Management | Admissions Open 2027–28</title>
+  <meta name="description" content="Discover your potential in hotel, hospitality, and culinary management at Runax Institute of Hotel Management, Kolkata. Admissions open for 2027–28." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    /* Show the intro loader only on the first visit of a session */
+    document.documentElement.classList.add('js');
+    try { if (sessionStorage.getItem('runaxIntroSeen')) document.documentElement.classList.add('no-loader'); } catch (e) {}
+  </script>
+</head>
+<body>
+  <!-- Intro Loader -->
+  <div class="intro-loader" id="introLoader" aria-hidden="true">
+    <img src="assets/runax/runax-logo.webp" alt="" class="intro-loader-logo" />
+    <div class="intro-loader-track"><div class="intro-loader-fill"></div></div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="announcement-inner">
+      <span class="sparkle-spin" aria-hidden="true">✦</span>
+      <span>Admissions open for academic session 2027–28</span>
+      <span class="divider-pipe">|</span>
+      <a href="#hero-form" class="announcement-link">Begin your journey</a>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Runax Institute of Hotel Management Home">
+        <img src="assets/runax/runax-logo.webp" alt="Runax Institute of Hotel Management" class="brand-logo-img" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#programs" class="nav-link">Programs &amp; Studies</a>
+        <a href="#why-us" class="nav-link">Why Choose Us</a>
+        <a href="#gallery" class="nav-link">Our Gallery</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#hero-form" class="btn btn-navy btn-sm nav-cta">Apply Now</a>
+        <button class="hamburger" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer-inner">
+        <a href="#about" class="mobile-nav-link">About Us</a>
+        <a href="#programs" class="mobile-nav-link">Programs &amp; Studies</a>
+        <a href="#why-us" class="mobile-nav-link">Why Choose Us</a>
+        <a href="#gallery" class="mobile-nav-link">Our Gallery</a>
+        <a href="#testimonials" class="mobile-nav-link">Testimonials</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <div class="mobile-drawer-cta">
+          <a href="#hero-form" class="btn btn-crimson btn-block">Apply Now — 2027–28 Intake</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-bg-image" aria-hidden="true">
+        <div class="hero-slide is-active" style="--img: url('assets/runax/hero-banner-1.webp')"></div>
+        <div class="hero-slide" style="--img: url('assets/runax/campus.webp')"></div>
+        <div class="hero-slide" style="--img: url('assets/runax/food-lab.webp')"></div>
+        <div class="hero-slide" style="--img: url('assets/runax/front-office.webp')"></div>
+        <div class="hero-slide" style="--img: url('assets/runax/food-beverage.webp')"></div>
+      </div>
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-grid-pattern"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow hero-stagger" style="--hd: 0ms">
+            <span class="sparkle-pulse">✦</span>
+            <span>RUNAX INSTITUTE OF HOTEL MANAGEMENT</span>
+          </div>
+          <h1 class="hero-title">
+            <span class="line"><span style="--i: 0">Your future starts here.</span></span>
+            <span class="line"><span style="--i: 1"><em class="text-crimson-italic">Your success</em></span></span>
+            <span class="line"><span style="--i: 2">begins at Runax.</span></span>
+          </h1>
+          <p class="hero-subtitle hero-stagger" style="--hd: 420ms">
+            Discover your potential in hotel, hospitality, and culinary management. Build the skills to turn your ambition into a professional future.
+          </p>
+          <div class="hero-buttons hero-stagger" style="--hd: 540ms">
+            <a href="#programs" class="btn btn-crimson btn-lg">
+              <span>Explore Programs</span>
+              <svg class="btn-icon icon-arrow-se" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 5L15 15M15 15V7M15 15H7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#hero-form" class="btn btn-outline-light btn-lg">
+              <span>Start Your Journey</span>
+              <svg class="btn-icon icon-arrow-ne" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 15L15 5M15 5H7M15 5V13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Enquiry Form Card -->
+        <div class="hero-form-card hero-stagger" id="hero-form" style="--hd: 300ms">
+          <div class="form-card-header">
+            <div>
+              <h2 class="form-card-title">Start Your Journey</h2>
+              <!-- <p class="form-card-subtitle">RUNAX INSTITUTE OF HOTEL MANAGEMENT</p> -->
+            </div>
+            <span class="intake-badge">2027–28 INTAKE</span>
+          </div>
+          <p class="form-card-lead">Share a few details and our admissions team will call you within 24 hours with course, fee and scholarship guidance.</p>
+
+          <form class="enquiry-form" id="heroEnquiryForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" id="heroName" name="fullName" placeholder="full name" required />
+              </div>
+              <div class="form-group">
+                <input type="email" id="heroEmail" name="email" placeholder="email address " required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <input type="tel" id="heroPhone" name="phone" placeholder="Phone number" required />
+              </div>
+              <div class="form-group">
+                <input type="text" id="heroCity" name="city" placeholder="City" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <select id="heroProgram" name="program" required>
+                  <option value="" disabled selected>Select program</option>
+                  <option value="Hotel Management">Hotel Management</option>
+                  <option value="Hospitality Management">Hospitality Management</option>
+                  <option value="Culinary Management">Culinary Management</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <select id="heroInterest" name="interest">
+                  <option value="Help me choose" selected>Study interest</option>
+                  <option value="Degree Program">Degree Program</option>
+                  <option value="Diploma Program">Diploma Program</option>
+                  <option value="Campus Visit">Campus Visit</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <textarea id="heroQuery" name="query" rows="2" placeholder="Tell us about your interests or questions…"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-crimson btn-block btn-submit">
+              <span>Submit</span>
+            </button>
+            <!-- <p class="form-helper">Opens your email app with your enquiry ready to send.</p> -->
+          </form>
+        </div>
+      </div>
+
+      <!-- Trust Strip -->
+      <div class="hero-trust-strip">
+        <div class="container trust-grid">
+          <div class="trust-item reveal" data-reveal="fade-up" style="--delay: 0.05s">
+            <div class="trust-icon anim-icon">
+              <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <path d="M10 7.5V5.8C10 4.8 10.8 4 11.8 4H16.2C17.2 4 18 4.8 18 5.8V7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M3.5 10C3.5 8.62 4.62 7.5 6 7.5H22C23.38 7.5 24.5 8.62 24.5 10V13.5H15.8V12.5C15.8 11.95 15.35 11.5 14.8 11.5H13.2C12.65 11.5 12.2 11.95 12.2 12.5V13.5H3.5V10Z" fill="currentColor"/>
+                <path d="M3.5 15H12.2V15.5C12.2 16.05 12.65 16.5 13.2 16.5H14.8C15.35 16.5 15.8 16.05 15.8 15.5V15H24.5V20.5C24.5 21.88 23.38 23 22 23H6C4.62 23 3.5 21.88 3.5 20.5V15Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <div>
+              <div class="trust-title">Career-focused</div>
+              <div class="trust-sub">Professional education</div>
+            </div>
+          </div>
+
+          <div class="trust-item reveal" data-reveal="fade-up" style="--delay: 0.15s">
+            <div class="trust-icon anim-icon">
+              <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <path d="M10.5 6.2C10.5 5 11.5 4.3 11.5 3.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" class="steam-line"/>
+                <path d="M17.5 6.2C17.5 5 18.5 4.3 18.5 3.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" class="steam-line delay-1"/>
+                <circle cx="14" cy="8.5" r="2" fill="currentColor"/>
+                <path d="M5.5 20C5.5 14.2 9.3 10.2 14 10.2C18.7 10.2 22.5 14.2 22.5 20H5.5Z" fill="currentColor"/>
+                <rect x="4" y="21.5" width="20" height="2.6" rx="1.3" fill="currentColor"/>
+              </svg>
+            </div>
+            <div>
+              <div class="trust-title">Practical</div>
+              <div class="trust-sub">Campus training labs</div>
+            </div>
+          </div>
+
+          <div class="trust-item reveal" data-reveal="fade-up" style="--delay: 0.25s">
+            <div class="trust-icon anim-icon">
+              <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <circle cx="14" cy="14" r="10" fill="currentColor"/>
+                <ellipse cx="14" cy="14" rx="4.4" ry="10" stroke="#ffffff" stroke-width="1.6"/>
+                <path d="M4 14H24" stroke="#ffffff" stroke-width="1.6"/>
+                <path d="M6.2 9.2H21.8" stroke="#ffffff" stroke-width="1.3"/>
+                <path d="M6.2 18.8H21.8" stroke="#ffffff" stroke-width="1.3"/>
+              </svg>
+            </div>
+            <div>
+              <div class="trust-title">Global</div>
+              <div class="trust-sub">Industry exposure</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Learn. Grow. Lead. Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal" data-reveal="fade-up">
+          <span class="eyebrow">LEARN. GROW. LEAD.</span>
+          <h2 class="section-title">Shaping Tomorrow’s Hospitality &amp; Healthcare Leaders</h2>
+          <p class="body-text">
+            At Runax, education is the beginning of a bigger journey. Our Kolkata campus brings professional learning and a vibrant student community together.
+          </p>
+          <p class="body-text">
+            Explore real working environments, from the front office and housekeeping lab to food production and beverage service. Find the course that fits your ambitions.
+          </p>
+          <a href="#programs" class="btn btn-crimson btn-lg">
+            <span>Discover Runax programs</span>
+            <svg class="btn-icon icon-arrow-se" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5 5L15 15M15 15V7M15 15H7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="about-bento reveal" data-reveal="fade-left">
+          <div class="bento-card bento-photo">
+            <img src="assets/runax/food-lab.webp" alt="Students training in the Food Production Lab at Runax" loading="lazy" />
+            <span class="bento-label">Food Production Lab</span>
+          </div>
+          <div class="bento-card bento-photo">
+            <img src="assets/runax/front-office.webp" alt="Front office training at Runax campus" loading="lazy" />
+            <span class="bento-label">Front Office Lab</span>
+          </div>
+          <div class="bento-card bento-photo">
+            <img src="assets/runax/housekeeping.webp" alt="Housekeeping Lab training suite" loading="lazy" />
+            <span class="bento-label">Housekeeping Lab</span>
+          </div>
+          <div class="bento-card bento-excellence">
+            <p class="bento-quote"><i>A Place to<br />Learn and Grow</i></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs & Studies Section -->
+    <section class="section programs-section" id="programs">
+      <div class="container">
+        <div class="section-header reveal" data-reveal="fade-up">
+          <span class="eyebrow">ACADEMIC OFFERINGS</span>
+          <h2 class="section-title">Programs &amp; Studies</h2>
+        </div>
+
+        <div class="programs-grid">
+          <!-- Card 1: Hotel Management -->
+          <article class="program-card interactive-tilt reveal" data-reveal="fade-up" style="--delay: 0.05s">
+            <div class="program-media">
+              <img src="assets/runax/front-office.webp" alt="Hotel Management training at Runax" loading="lazy" />
+              <span class="program-tag">HOTEL OPERATIONS</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Hotel Management</h3>
+              <ul class="program-list">
+                <li>Hotel operations</li>
+                <li>Food &amp; beverage service</li>
+                <li>Front office management</li>
+                <li>Professional career preparation</li>
+              </ul>
+              <button type="button" class="underlined-link explore-course-btn" data-course="hotel">
+                <span>Explore Course</span>
+                <span class="arrow-slot" aria-hidden="true">
+                  <svg class="inline-arrow arrow-out" viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <svg class="inline-arrow arrow-in" viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2: Hospitality Management -->
+          <article class="program-card interactive-tilt reveal" data-reveal="fade-up" style="--delay: 0.15s">
+            <div class="program-media">
+              <img src="assets/runax/housekeeping.webp" alt="Hospitality Management training at Runax" loading="lazy" />
+              <span class="program-tag">HOSPITALITY</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Hospitality Management</h3>
+              <ul class="program-list">
+                <li>Guest relations &amp; concierge</li>
+                <li>Accommodation &amp; housekeeping</li>
+                <li>Event &amp; resort management</li>
+                <li>Global hospitality placement</li>
+              </ul>
+              <button type="button" class="underlined-link explore-course-btn" data-course="hospitality">
+                <span>Explore Course</span>
+                <span class="arrow-slot" aria-hidden="true">
+                  <svg class="inline-arrow arrow-out" viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <svg class="inline-arrow arrow-in" viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3: Culinary Management -->
+          <article class="program-card interactive-tilt reveal" data-reveal="fade-up" style="--delay: 0.25s">
+            <div class="program-media">
+              <img src="assets/runax/food-lab.webp" alt="Culinary Management kitchen lab at Runax" loading="lazy" />
+              <span class="program-tag">CULINARY</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Culinary Management</h3>
+              <ul class="program-list">
+                <li>Culinary skills</li>
+                <li>Food preparation</li>
+                <li>Kitchen management</li>
+                <li>Practical learning</li>
+              </ul>
+              <button type="button" class="underlined-link explore-course-btn" data-course="culinary">
+                <span>Explore Course</span>
+                <span class="arrow-slot" aria-hidden="true">
+                  <svg class="inline-arrow arrow-out" viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <svg class="inline-arrow arrow-in" viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section why-section" id="why-us">
+      <div class="container">
+        <div class="section-header reveal" data-reveal="fade-up">
+          <h2 class="section-title">Why Choose Us</h2>
+          <p class="section-sub">A learning environment built around your professional future.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card reveal" data-reveal="fade-up" style="--delay: 0.05s">
+            <div class="why-icon">
+              <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path class="icon-solid" d="M5 11.5C5 9.84 6.34 8.5 8 8.5H17.5C18.88 8.5 20 9.62 20 11V31.5C18.9 30.5 17.4 30 15.8 30H8C6.34 30 5 28.66 5 27V11.5Z" fill="currentColor"/>
+                <path class="icon-solid" d="M35 11.5C35 9.84 33.66 8.5 32 8.5H22.5C21.12 8.5 20 9.62 20 11V31.5C21.1 30.5 22.6 30 24.2 30H32C33.66 30 35 28.66 35 27V11.5Z" fill="currentColor"/>
+                <path class="icon-cutout" d="M20 11V31.5" stroke="var(--icon-bg, #b81d2f)" stroke-width="2"/>
+                <path class="icon-cutout" d="M9.5 15H15.5M9.5 20H15.5M24.5 15H30.5M24.5 20H30.5" stroke="var(--icon-bg, #b81d2f)" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="why-title">Professional Learning</h3>
+            <p class="why-desc">Discover a range of management courses designed to prepare you for professional life.</p>
+          </div>
+
+          <div class="why-card reveal" data-reveal="fade-up" style="--delay: 0.15s">
+            <div class="why-icon">
+              <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path class="icon-solid" d="M5.33 6.5C5.33 5.67 5.89 5 6.58 5C7.27 5 7.83 5.67 7.83 6.5V13.5H10.08V6.5C10.08 5.67 10.64 5 11.33 5C12.02 5 12.58 5.67 12.58 6.5V13.5H14.83V6.5C14.83 5.67 15.39 5 16.08 5C16.77 5 17.33 5.67 17.33 6.5V15C17.33 17.4 15.4 19.3 12.83 19.6V32.5C12.83 33.6 12.16 34.5 11.33 34.5C10.5 34.5 9.83 33.6 9.83 32.5V19.6C7.26 19.3 5.33 17.4 5.33 15V6.5Z" fill="currentColor"/>
+                <path class="icon-solid" d="M25.2 5C29.5 5 32.5 9 32.5 14.8C32.5 18.8 30.6 21.6 28.2 22.5V32.5C28.2 33.6 27.3 34.5 26.2 34.5C25.1 34.5 24.2 33.6 24.2 32.5V6.5C24.2 5.67 24.65 5 25.2 5Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="why-title">Practical Training &amp; Campus Labs</h3>
+            <p class="why-desc">Explore dedicated spaces for food production, front office, housekeeping and food &amp; beverage learning.</p>
+          </div>
+
+          <div class="why-card reveal" data-reveal="fade-up" style="--delay: 0.25s">
+            <div class="why-icon">
+              <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path class="icon-solid-stroke" d="M14.5 12.5V9.5C14.5 8.12 15.62 7 17 7H23C24.38 7 25.5 8.12 25.5 9.5V12.5" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+                <path class="icon-solid" d="M5.5 15.5C5.5 13.57 7.07 12 9 12H31C32.93 12 34.5 13.57 34.5 15.5V20.5H22.2V19.2C22.2 18.54 21.66 18 21 18H19C18.34 18 17.8 18.54 17.8 19.2V20.5H5.5V15.5Z" fill="currentColor"/>
+                <path class="icon-solid" d="M5.5 22.3H17.8V23C17.8 23.66 18.34 24.2 19 24.2H21C21.66 24.2 22.2 23.66 22.2 23V22.3H34.5V29.5C34.5 31.43 32.93 33 31 33H9C7.07 33 5.5 31.43 5.5 29.5V22.3Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="why-title">Career Opportunities</h3>
+            <p class="why-desc">Move towards your next chapter with training, placement services and global exposure.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Runax in Numbers Section -->
+    <section class="section numbers-section">
+      <div class="container">
+        <div class="section-header reveal" data-reveal="fade-up">
+          <span class="eyebrow">THE RUNAX EXPERIENCE</span>
+          <h2 class="section-title">Runax in numbers</h2>
+        </div>
+
+        <div class="numbers-grid">
+          <div class="number-item reveal" data-reveal="fade-up" style="--delay: 0.05s">
+            <div class="number-value" data-count="95" data-suffix="%">0%</div>
+            <div class="number-label">Placement support</div>
+          </div>
+          <div class="number-item reveal" data-reveal="fade-up" style="--delay: 0.12s">
+            <div class="number-value" data-count="15" data-suffix="+">0+</div>
+            <div class="number-label">Global hotel partners</div>
+          </div>
+          <div class="number-item reveal" data-reveal="fade-up" style="--delay: 0.19s">
+            <div class="number-value" data-count="10" data-suffix="K+">0K+</div>
+            <div class="number-label">Students trained</div>
+          </div>
+          <div class="number-item reveal" data-reveal="fade-up" style="--delay: 0.26s">
+            <div class="number-value" data-count="25" data-suffix="+">0+</div>
+            <div class="number-label">Expert mentors &amp; chefs</div>
+          </div>
+        </div>
+
+        <div class="numbers-cta reveal" data-reveal="fade-up">
+          <a href="#contact" class="btn btn-crimson btn-lg">
+            <span>Talk to Admissions</span>
+            <svg class="btn-icon icon-arrow-se" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5 5L15 15M15 15V7M15 15H7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Gallery Section -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal" data-reveal="fade-up">
+          <span class="eyebrow">CAMPUS LIFE &amp; LABS</span>
+          <h2 class="section-title">Our Gallery</h2>
+          <p class="section-sub">Take a closer look at the spaces where learning comes to life.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-card reveal" data-reveal="scale-in" data-index="0" style="--delay: 0.04s">
+            <img src="assets/runax/food-lab.webp" alt="Food Production Lab" loading="lazy" />
+            <span class="gallery-caption">
+              <span>Food Production Lab</span>
+              <span class="gallery-plus" aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-card reveal" data-reveal="scale-in" data-index="1" style="--delay: 0.08s">
+            <img src="assets/runax/front-office.webp" alt="Front Office" loading="lazy" />
+            <span class="gallery-caption">
+              <span>Front Office</span>
+              <span class="gallery-plus" aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-card reveal" data-reveal="scale-in" data-index="2" style="--delay: 0.12s">
+            <img src="assets/runax/classroom.webp" alt="Classroom" loading="lazy" />
+            <span class="gallery-caption">
+              <span>Classroom</span>
+              <span class="gallery-plus" aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-card reveal" data-reveal="scale-in" data-index="3" style="--delay: 0.16s">
+            <img src="assets/runax/housekeeping.webp" alt="Housekeeping Lab" loading="lazy" />
+            <span class="gallery-caption">
+              <span>Housekeeping Lab</span>
+              <span class="gallery-plus" aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-card reveal" data-reveal="scale-in" data-index="4" style="--delay: 0.20s">
+            <img src="assets/runax/food-beverage.webp" alt="Food &amp; Beverage Lab" loading="lazy" />
+            <span class="gallery-caption">
+              <span>Food &amp; Beverage Lab</span>
+              <span class="gallery-plus" aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-card reveal" data-reveal="scale-in" data-index="5" style="--delay: 0.24s">
+            <img src="assets/runax/campus.webp" alt="Runax Campus" loading="lazy" />
+            <span class="gallery-caption">
+              <span>Runax Campus</span>
+              <span class="gallery-plus" aria-hidden="true">+</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mid-Page CTA Banner -->
+    <section class="cta-banner-section">
+      <div class="container cta-banner-grid">
+        <div class="cta-banner-copy reveal" data-reveal="fade-up">
+          <span class="eyebrow eyebrow-light">YOUR NEXT CHAPTER STARTS HERE</span>
+          <h2 class="cta-banner-title">Turn Your Ambition into an Extraordinary Career.</h2>
+          <p class="cta-banner-sub">
+            A world of possibility begins with a single step. Explore your interests and find your place at Runax.
+          </p>
+          <div class="cta-banner-buttons">
+            <a href="#hero-form" class="btn btn-white">Apply Now</a>
+            <a href="#contact" class="btn btn-crimson">
+              <span>Begin Your Journey</span>
+              <svg class="btn-icon icon-arrow-ne" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 15L15 5M15 5H7M15 5V13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="cta-banner-visual reveal" data-reveal="fade-left">
+          <div class="cta-visual-glow" aria-hidden="true"></div>
+          <img src="assets/runax/cta-chef-server.webp" alt="A Runax culinary student holding a whisk beside a hospitality student in a suit carrying a silver cloche" width="1322" height="1190" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal" data-reveal="fade-up">
+          <span class="eyebrow">STUDENT STORIES</span>
+          <h2 class="section-title">What Our Students Are Saying</h2>
+          <p class="section-sub">Real stories from our alumni across hospitality and healthcare.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal" data-reveal="fade-up" style="--delay: 0.05s">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              “The kitchen training labs at Runax are simply spectacular. The continuous hands-on knife skills, bakery techniques, and mentor chef sessions gave me the confidence to secure a pastry chef role in Dubai.”
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">SK</div>
+              <div>
+                <div class="author-name">Suman Karmakar</div>
+                <div class="author-meta">Culinary Arts · Batch 2023</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal" data-reveal="fade-up" style="--delay: 0.15s">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              “The grooming standards, language lab training, and front-desk software exposure prepared me for immediate recruitment. I was placed at Taj Bengal right during my final semester.”
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">CR</div>
+              <div>
+                <div class="author-name">Catherine Roy</div>
+                <div class="author-meta">Hotel Management · Batch 2024</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal" data-reveal="fade-up" style="--delay: 0.25s">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              “Hospitality Management at Runax provides real luxury hotel and guest-relations rotations. We learned front-desk PMS systems, event coordination, and service protocols practically.”
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">PD</div>
+              <div>
+                <div class="author-name">Peter Dasgupta</div>
+                <div class="author-meta">Hospitality Management · Batch 2023</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Associates Section + Animated Scroller -->
+    <section class="section associates-section" id="associates">
+      <div class="container associates-grid">
+        <div class="associates-copy reveal" data-reveal="fade-up">
+          <span class="eyebrow">INDUSTRY CONNECTIONS</span>
+          <h2 class="section-title">Our Associates</h2>
+          <p class="body-text">
+            Meet some of the organisations featured in Runax’s associate network.
+          </p>
+          <a href="#contact" class="btn btn-crimson btn-lg">
+            <span>Explore our institute</span>
+            <svg class="btn-icon icon-arrow-se" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5 5L15 15M15 15V7M15 15H7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="associates-logos-wrap reveal" data-reveal="fade-left">
+          <div class="associates-logos-grid">
+            <div class="partner-badge"><img src="assets/runax/assoc-1.webp" alt="Runax Hospitality Associate" loading="lazy" /></div>
+            <div class="partner-badge"><img src="assets/runax/assoc-2.webp" alt="Runax Hospitality Associate" loading="lazy" /></div>
+            <div class="partner-badge"><img src="assets/runax/assoc-3.webp" alt="Runax Hospitality Associate" loading="lazy" /></div>
+            <div class="partner-badge"><img src="assets/runax/assoc-4.webp" alt="Runax Hospitality Associate" loading="lazy" /></div>
+            <div class="partner-badge"><img src="assets/runax/assoc-5.webp" alt="Runax Hospitality Associate" loading="lazy" /></div>
+            <div class="partner-badge"><img src="assets/runax/assoc-6.webp" alt="Runax Hospitality Associate" loading="lazy" /></div>
+            <div class="partner-badge"><img src="assets/runax/assoc-7.webp" alt="Runax Hospitality Associate" loading="lazy" /></div>
+            <div class="partner-badge"><img src="assets/runax/assoc-8.webp" alt="Runax Hospitality Associate" loading="lazy" /></div>
+            <div class="partner-badge"><img src="assets/runax/assoc-9.webp" alt="Apollo Hospitals" loading="lazy" /></div>
+            <div class="partner-badge"><img src="assets/runax/assoc-10.webp" alt="AMRI Hospitals" loading="lazy" /></div>
+            <div class="partner-badge"><img src="assets/runax/assoc-11.webp" alt="IndiGo" loading="lazy" /></div>
+            <div class="partner-badge"><img src="assets/runax/assoc-12.webp" alt="Medica Hospitals" loading="lazy" /></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Infinite Animated Scroller -->
+      <div class="marquee-wrapper" aria-label="Industry associate network scroller">
+        <div class="marquee-track">
+          <div class="marquee-content">
+            <span class="marquee-pill">Taj Bengal</span>
+            <span class="marquee-pill">The Oberoi Grand</span>
+            <span class="marquee-pill">JW Marriott</span>
+            <span class="marquee-pill">ITC Royal Bengal</span>
+            <span class="marquee-pill">Hyatt Regency</span>
+            <span class="marquee-pill">Radisson Blu</span>
+            <span class="marquee-pill">Apollo Gleneagles</span>
+            <span class="marquee-pill">Fortis Healthcare</span>
+            <span class="marquee-pill">Hilton Worldwide</span>
+            <span class="marquee-pill">IndiGo Aviation</span>
+          </div>
+          <div class="marquee-content" aria-hidden="true">
+            <span class="marquee-pill">Taj Bengal</span>
+            <span class="marquee-pill">The Oberoi Grand</span>
+            <span class="marquee-pill">JW Marriott</span>
+            <span class="marquee-pill">ITC Royal Bengal</span>
+            <span class="marquee-pill">Hyatt Regency</span>
+            <span class="marquee-pill">Radisson Blu</span>
+            <span class="marquee-pill">Apollo Gleneagles</span>
+            <span class="marquee-pill">Fortis Healthcare</span>
+            <span class="marquee-pill">Hilton Worldwide</span>
+            <span class="marquee-pill">IndiGo Aviation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2027-28 Intake Banner -->
+    <section class="intake-banner-section">
+      <div class="container intake-grid">
+        <div class="intake-copy reveal" data-reveal="fade-up">
+          <span class="eyebrow">2027–28 INTAKE</span>
+          <h2 class="intake-title">Start Your <em class="text-crimson-italic">Journey.</em></h2>
+          <p class="intake-sub">
+            Seats for the 2027–28 session are filling fast. Train in real hotel labs, learn from industry chefs and managers,
+            and step into a career with leading hotels, airlines and hospitals across India and abroad.
+          </p>
+          <a href="#contact" class="btn btn-crimson btn-lg">
+            <span>Talk to Admissions</span>
+            <svg class="btn-icon icon-arrow-ne" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5 15L15 5M15 5H7M15 5V13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+        <div class="intake-visual reveal" data-reveal="fade-left">
+          <img src="assets/student-journey.png" alt="Runax student ready for hospitality career" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Campus Tour Section -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal" data-reveal="fade-up">
+          <span class="eyebrow eyebrow-light">COME SAY HELLO</span>
+          <h2 class="contact-title">Plan to Tour Campus</h2>
+          <p class="contact-sub">Meet our admissions team and discover your next step.</p>
+
+          <div class="contact-details">
+            <div class="contact-block">
+              <span class="contact-label">Campus Address</span>
+              <p>Runax Excellence Campus<br />Baligori, Newtown, Kolkata 700156</p>
+            </div>
+
+            <div class="contact-block">
+              <span class="contact-label">Admissions Hotline</span>
+              <p>
+                <a href="tel:+918961629333">+91 89616 29333</a><br />
+                <a href="tel:+918961639333">+91 89616 39333</a>
+              </p>
+            </div>
+
+            <div class="contact-block">
+              <span class="contact-label">Email Enquiries</span>
+              <p><a href="mailto:admission@runaxinstitute.com">admission@runaxinstitute.com</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal" data-reveal="fade-left">
+          <div class="form-card-header">
+            <div>
+              <h3 class="form-card-title">Admissions Open</h3>
+            </div>
+            <span class="intake-badge">2027–28 INTAKE</span>
+          </div>
+          <p class="form-card-lead">Ask about courses, fees, scholarships or a campus visit.</p>
+
+          <form class="enquiry-form" id="footerEnquiryForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" id="footerName" name="fullName" placeholder="Full name" required />
+              </div>
+              <div class="form-group">
+                <input type="email" id="footerEmail" name="email" placeholder="Email address" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <input type="tel" id="footerPhone" name="phone" placeholder="Phone number" required />
+              </div>
+              <div class="form-group">
+                <input type="text" id="footerCity" name="city" placeholder="City" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <select id="footerCourse" name="program" required>
+                  <option value="" disabled selected>Select program</option>
+                  <option value="Hotel Management">Hotel Management</option>
+                  <option value="Hospitality Management">Hospitality Management</option>
+                  <option value="Culinary Management">Culinary Management</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <select id="footerInterest" name="interest">
+                  <option value="Help me choose" selected>Study interest</option>
+                  <option value="Degree Program">Degree Program</option>
+                  <option value="Diploma Program">Diploma Program</option>
+                  <option value="Campus Visit">Campus Visit</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <textarea id="footerMessage" name="query" rows="2" placeholder="What would you like to know?"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-crimson btn-block btn-submit">
+              <span>Submit</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copyright">© 2026 Runax Institute of Hotel Management.</p>
+      <div class="footer-links">
+        <a href="#contact">Privacy Policy</a>
+        <a href="#top" class="back-to-top-link">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button (especially handy on mobile) -->
+  <button type="button" class="floating-top-btn" id="floatingTopBtn" aria-label="Scroll back to top">
+    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path d="M10 15V5M10 5L5 10M10 5L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="modal-overlay" id="galleryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Campus Gallery Preview">
+    <div class="lightbox-dialog">
+      <button type="button" class="modal-close" id="lightboxClose" aria-label="Close gallery preview">✕</button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+      <img src="" alt="" id="lightboxImg" />
+      <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- Course Details Modal -->
+  <div class="modal-overlay" id="courseModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="courseModalTitle">
+    <div class="course-dialog">
+      <button type="button" class="modal-close" id="courseModalClose" aria-label="Close course details">✕</button>
+      <span class="eyebrow" id="courseModalTag">HOSPITALITY</span>
+      <h3 class="course-modal-title" id="courseModalTitle">Hotel Management</h3>
+      <p class="course-modal-desc" id="courseModalDesc"></p>
+      <div class="course-modal-highlights">
+        <h4>Key Learning Modules</h4>
+        <ul id="courseModalList"></ul>
+      </div>
+      <div class="course-modal-actions">
+        <button type="button" class="btn btn-crimson" id="courseModalApply">Apply for this Program</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Sticky Bottom CTA Bar -->
+  <div class="mobile-cta-bar" id="mobileCtaBar">
+    <a href="tel:+918961629333" class="btn btn-navy btn-sm">Call Admissions</a>
+    <a href="#hero-form" class="btn btn-crimson btn-sm">Apply Now ↗</a>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
