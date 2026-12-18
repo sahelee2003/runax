@@ -1265,19 +1265,19 @@ html:not(.js-reveal) .section-header .eyebrow::after {
    Programs & Studies Section
    ========================================================================== */
 .programs-section {
-  background: linear-gradient(135deg, #10153d 0%, #1c2666 52%, #8e1628 100%);
+  background: url('assets/runax/bg.jpg') center / cover no-repeat;
 }
 
 .programs-section .eyebrow {
-  color: var(--gold-bright);
+  color: var(--navy);
 }
 
 .programs-section .section-title {
-  color: #ffffff;
+  color: var(--navy);
 }
 
 .programs-section .section-sub {
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--text-body);
 }
 
 .programs-grid {
@@ -1287,19 +1287,21 @@ html:not(.js-reveal) .section-header .eyebrow::after {
 }
 
 .program-card {
-  background: var(--bg-white);
-  border: 1px solid var(--border-light);
   border-radius: var(--radius-md);
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+  background: rgba(255, 255, 255, 0.30);
+  border: 1.5px solid rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(10px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  box-shadow: 0 18px 40px -14px rgba(23, 31, 82, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  transition: transform 360ms var(--ease-out), box-shadow 360ms var(--ease-out);
 }
 
 .program-card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow-md);
-  border-color: rgba(196, 132, 63, 0.45);
+  transform: translateY(-6px) scale(1.015);
+  box-shadow: 0 26px 52px -16px rgba(23, 31, 82, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.92);
 }
 
 .program-media {
@@ -1522,22 +1524,25 @@ html:not(.js-reveal) .section-header .eyebrow::after {
    Runax in Numbers
    ========================================================================== */
 .numbers-section {
-  background: linear-gradient(135deg, #10153d 0%, #1c2666 52%, #8e1628 100%);
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background:
+    radial-gradient(620px circle at 10% 18%, rgba(154, 192, 255, 0.55) 0%, transparent 65%),
+    radial-gradient(620px circle at 90% 82%, rgba(235, 130, 146, 0.16) 0%, transparent 65%),
+    linear-gradient(135deg, #e7f0ff 0%, #f6f4fa 52%, #fbf2f4 100%);
+  border-top: 1px solid rgba(23, 31, 82, 0.08);
+  border-bottom: 1px solid rgba(23, 31, 82, 0.08);
 }
 
 .numbers-section .eyebrow {
-  color: var(--gold-bright);
+  color: var(--gold);
 }
 
 .numbers-section .section-title {
-  color: #ffffff;
+  color: var(--navy);
 }
 
 .numbers-cta .btn-crimson {
-  border-color: rgba(255, 255, 255, 0.22);
-  box-shadow: 0 12px 28px -8px rgba(4, 6, 24, 0.55);
+  border-color: transparent;
+  box-shadow: 0 10px 24px -8px rgba(184, 29, 47, 0.35);
 }
 
 .numbers-grid {
@@ -1561,14 +1566,14 @@ html:not(.js-reveal) .section-header .eyebrow::after {
   top: 18%;
   bottom: 18%;
   width: 1px;
-  background: rgba(255, 255, 255, 0.22);
+  background: rgba(23, 31, 82, 0.14);
 }
 
 .number-value {
   font-family: var(--font-serif);
   font-size: clamp(2.4rem, 4vw, 3.4rem);
   font-weight: 600;
-  color: #ffffff;
+  color: var(--navy);
   line-height: 1.08;
   margin-bottom: 8px;
   font-variant-numeric: tabular-nums;
@@ -1576,7 +1581,7 @@ html:not(.js-reveal) .section-header .eyebrow::after {
 }
 
 .number-value.counting {
-  color: var(--gold-bright);
+  color: var(--crimson);
 }
 
 .number-value.counted {
@@ -1599,7 +1604,7 @@ html:not(.js-reveal) .section-header .eyebrow::after {
 
 .number-label {
   font-size: 1rem;
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--text-body);
   font-weight: 500;
 }
 
@@ -1777,42 +1782,10 @@ html:not(.js-reveal) .section-header .eyebrow::after {
   box-shadow: 0 22px 44px -14px rgba(17, 22, 63, 0.18);
 }
 
-/* ==========================================================================
-   Engaging cards: gradient border + cursor spotlight on hover
-   ========================================================================== */
-.program-card {
-  --card-bg: var(--bg-white);
-  --mx: 50%;
-  --my: 0%;
-  border: 1.5px solid transparent;
-  background:
-    radial-gradient(420px circle at var(--mx) var(--my), rgba(224, 179, 110, 0) 0%, transparent 60%) padding-box,
-    linear-gradient(var(--card-bg), var(--card-bg)) padding-box,
-    linear-gradient(rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.22)) border-box;
-  box-shadow: 0 20px 44px -16px rgba(4, 6, 24, 0.5);
-}
-
-.program-card:hover {
-  border-color: transparent;
-  background:
-    radial-gradient(420px circle at var(--mx) var(--my), rgba(224, 179, 110, 0.22) 0%, transparent 60%) padding-box,
-    linear-gradient(var(--card-bg), var(--card-bg)) padding-box,
-    linear-gradient(135deg, var(--crimson) 0%, var(--gold-mid) 50%, var(--gold-bright) 100%) border-box;
-  box-shadow: 0 24px 48px -18px rgba(30, 24, 60, 0.32), 0 0 0 4px rgba(224, 179, 110, 0.12);
-}
-
-/* Program card: rounded image inset, title warms on hover */
+/* Program card: rounded image inset */
 .program-media {
   margin: 8px 8px 0;
   border-radius: calc(var(--radius-md) - 6px);
-}
-
-.program-title {
-  transition: color var(--transition);
-}
-
-.program-card:hover .program-title {
-  color: var(--crimson);
 }
 
 .stars {
@@ -1865,26 +1838,29 @@ html:not(.js-reveal) .section-header .eyebrow::after {
    Our Associates + Infinite Animated Scroller
    ========================================================================== */
 .associates-section {
-  background: linear-gradient(135deg, #10153d 0%, #1c2666 52%, #8e1628 100%);
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  background:
+    radial-gradient(620px circle at 10% 18%, rgba(154, 192, 255, 0.55) 0%, transparent 65%),
+    radial-gradient(620px circle at 90% 82%, rgba(235, 130, 146, 0.16) 0%, transparent 65%),
+    linear-gradient(135deg, #e7f0ff 0%, #f6f4fa 52%, #fbf2f4 100%);
+  border-top: 1px solid rgba(23, 31, 82, 0.08);
   padding-bottom: 0;
 }
 
 .associates-section .eyebrow {
-  color: var(--gold-bright);
+  color: var(--gold);
 }
 
 .associates-section .section-title {
-  color: #ffffff;
+  color: var(--navy);
 }
 
 .associates-section .body-text {
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--text-body);
 }
 
 .associates-section .btn-crimson {
-  border-color: rgba(255, 255, 255, 0.22);
-  box-shadow: 0 12px 28px -8px rgba(4, 6, 24, 0.55);
+  border-color: transparent;
+  box-shadow: 0 10px 24px -8px rgba(184, 29, 47, 0.35);
 }
 
 .associates-grid {
@@ -1903,29 +1879,19 @@ html:not(.js-reveal) .section-header .eyebrow::after {
 
 .partner-badge {
   position: relative;
-  background: var(--bg-white);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.58);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1.5px solid rgba(255, 255, 255, 0.82);
   border-radius: var(--radius-md);
   padding: 10px;
   display: flex;
   align-items: center;
   justify-content: center;
   min-height: 116px;
-  box-shadow: 0 12px 28px -10px rgba(4, 6, 24, 0.45);
+  box-shadow: 0 12px 26px -10px rgba(23, 31, 82, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.9);
   overflow: hidden;
-  isolation: isolate;
-  transition: transform 450ms var(--ease-out), border-color var(--transition), box-shadow 450ms var(--ease-out);
-}
-
-/* Soft gold glow rises behind the logo on hover */
-.partner-badge::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: radial-gradient(120% 90% at 50% 110%, rgba(243, 223, 194, 0.95) 0%, rgba(255, 255, 255, 0) 70%);
-  opacity: 0;
-  transition: opacity 450ms var(--ease-out);
+  transition: transform 360ms var(--ease-out), box-shadow 360ms var(--ease-out);
 }
 
 /* The source logos carry a thin grey ring; clip just inside it and enlarge */
@@ -1940,13 +1906,8 @@ html:not(.js-reveal) .section-header .eyebrow::after {
 }
 
 .partner-badge:hover {
-  transform: translateY(-4px);
-  border-color: rgba(196, 132, 63, 0.5);
-  box-shadow: 0 16px 30px -12px rgba(30, 24, 60, 0.22);
-}
-
-.partner-badge:hover::before {
-  opacity: 1;
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 18px 34px -12px rgba(23, 31, 82, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.95);
 }
 
 .partner-badge:hover img {
@@ -1957,9 +1918,11 @@ html:not(.js-reveal) .section-header .eyebrow::after {
 .marquee-wrapper {
   width: 100%;
   overflow: hidden;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-  background: rgba(10, 14, 42, 0.45);
+  border-top: 1px solid rgba(255, 255, 255, 0.7);
+  border-bottom: 1px solid rgba(23, 31, 82, 0.08);
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   padding: 16px 0;
 }
 
@@ -1990,12 +1953,12 @@ html:not(.js-reveal) .section-header .eyebrow::after {
   align-items: center;
   gap: 8px;
   padding: 8px 18px;
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(23, 31, 82, 0.1);
   border-radius: 999px;
   font-size: 0.8rem;
   font-weight: 600;
-  color: #ffffff;
+  color: var(--navy);
   white-space: nowrap;
 }
 
@@ -2617,7 +2580,7 @@ html.js-reveal .reveal.is-visible {
   }
 
   .number-item:nth-child(-n+2) {
-    border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+    border-bottom: 1px solid rgba(23, 31, 82, 0.14);
   }
 
   .gallery-grid {

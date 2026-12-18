@@ -185,17 +185,6 @@ document.addEventListener('DOMContentLoaded', () => {
     revealElements.forEach((el) => el.classList.add('is-visible'));
   }
 
-  // Cursor spotlight: a soft gold glow tracks the mouse inside each card
-  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    document.querySelectorAll('.program-card').forEach((card) => {
-      card.addEventListener('mousemove', (e) => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
-        card.style.setProperty('--my', `${e.clientY - rect.top}px`);
-      });
-    });
-  }
-
   if (window.matchMedia('(pointer: fine)').matches && !prefersReducedMotion) {
     document.querySelectorAll('.interactive-tilt, .testimonial-card').forEach((card) => {
       card.addEventListener('mousemove', (e) => {
