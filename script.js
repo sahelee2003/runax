@@ -88,7 +88,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (heroBgImage && heroSection) {
       const rect = heroSection.getBoundingClientRect();
       const heroProgress = Math.min(1, Math.max(0, -rect.top / (rect.height || 1)));
-      heroBgImage.style.transform = `translate3d(0, ${heroProgress * 12}%, 0) scale(${1 + heroProgress * 0.05})`;
+      heroBgImage.style.transform = `translate3d(0, ${heroProgress * 6}%, 0) scale(${1.04 + heroProgress * 0.04})`;
     }
 
     if (mobileCtaBar && heroFormCard) {

@@ -564,23 +564,27 @@ button {
 
 .hero-bg-image {
   position: absolute;
-  inset: 0;
+  inset: -6% 0;
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
+  transform-origin: center center;
 }
 
-/* Black gradient wash keeps hero copy readable over every slide */
-.hero-bg-image::after {
+/* Black gradient wash keeps hero copy readable over every slide regardless of GPU layer transforms */
+.hero-section::before {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(100deg, rgba(6, 6, 6, 0.88) 0%, rgba(12, 12, 12, 0.74) 52%, rgba(6, 6, 6, 0.62) 100%);
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(100deg, rgba(6, 6, 6, 0.9) 0%, rgba(12, 12, 12, 0.78) 52%, rgba(6, 6, 6, 0.64) 100%);
 }
 
 .hero-slide {
   position: absolute;
   inset: 0;
+  z-index: 0;
   background: var(--img) center / cover no-repeat;
   opacity: 0;
   transform: scale(1.12);
@@ -595,6 +599,7 @@ button {
 .hero-ambient {
   position: absolute;
   inset: 0;
+  z-index: 1;
   pointer-events: none;
   overflow: hidden;
 }
