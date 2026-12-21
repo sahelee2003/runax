@@ -2182,7 +2182,7 @@ html:not(.js-reveal) .section-header .eyebrow::after {
 .intake-banner-section {
   position: relative;
   background: #FFFFFF;
-  padding: 56px 0;
+  padding: 24px 0 40px;
   overflow: hidden;
 }
 
@@ -2192,15 +2192,16 @@ html:not(.js-reveal) .section-header .eyebrow::after {
   background: #F8F3EC;
   border: 1px solid rgba(199, 183, 147, 0.65);
   border-radius: 40px;
-  padding: 40px 120px;
+  padding: 44px 48px 44px 150px;
+  min-height: 450px;
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: 48px;
+  grid-template-columns: 1fr 1.12fr;
+  gap: 24px;
   align-items: center;
 }
 
 .intake-copy {
-  max-width: 560px;
+  max-width: 620px;
   padding-bottom: 0;
 }
 
@@ -2219,10 +2220,10 @@ html:not(.js-reveal) .section-header .eyebrow::after {
 }
 
 .intake-sub {
-  font-size: 0.98rem;
-  line-height: 1.7;
+  font-size: 0.96rem;
+  line-height: 1.68;
   color: var(--text-body);
-  max-width: 480px;
+  max-width: 540px;
   margin-bottom: 26px;
 }
 
@@ -2230,17 +2231,22 @@ html:not(.js-reveal) .section-header .eyebrow::after {
   position: relative;
   display: flex;
   justify-content: center;
-  align-items: flex-end;
+  align-items: center;
 }
 
 .intake-visual img {
   position: relative;
   z-index: 1;
-  width: auto;
-  max-width: 100%;
-  max-height: 500px;
-  margin-bottom: -14px;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: -16px 0;
   object-fit: contain;
+  transition: transform 700ms var(--ease-out);
+}
+
+.intake-visual:hover img {
+  transform: translateY(-6px) scale(1.02);
 }
 
 /* ==========================================================================
@@ -2901,7 +2907,9 @@ html.js-reveal .reveal.is-visible {
   }
 
   .intake-visual img {
-    max-height: 400px;
+    max-width: 420px;
+    max-height: none;
+    margin: 0;
   }
 }
 
