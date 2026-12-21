@@ -343,69 +343,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* ------------------------------------------------------------------------
-     8. Gallery Lightbox Modal
-     ------------------------------------------------------------------------ */
-  const galleryItems = [
-    { src: 'assets/runax/food-lab.webp', title: 'Food Production Lab' },
-    { src: 'assets/runax/front-office.webp', title: 'Front Office' },
-    { src: 'assets/runax/classroom.webp', title: 'Classroom' },
-    { src: 'assets/runax/housekeeping.webp', title: 'Housekeeping Lab' },
-    { src: 'assets/runax/food-beverage.webp', title: 'Food & Beverage Lab' },
-    { src: 'assets/runax/campus.webp', title: 'Runax Campus' },
-  ];
-
-  const galleryModal = document.getElementById('galleryModal');
-  const lightboxImg = document.getElementById('lightboxImg');
-  const lightboxCaption = document.getElementById('lightboxCaption');
-  const lightboxClose = document.getElementById('lightboxClose');
-  const lightboxPrev = document.getElementById('lightboxPrev');
-  const lightboxNext = document.getElementById('lightboxNext');
-  let activeGalleryIndex = 0;
-
-  const renderLightbox = (index) => {
-    activeGalleryIndex = (index + galleryItems.length) % galleryItems.length;
-    const item = galleryItems[activeGalleryIndex];
-    if (lightboxImg) {
-      lightboxImg.src = item.src;
-      lightboxImg.alt = item.title;
-    }
-    if (lightboxCaption) {
-      lightboxCaption.textContent = item.title;
-    }
-  };
-
-  const openLightbox = (index) => {
-    renderLightbox(index);
-    if (galleryModal) {
-      galleryModal.classList.add('open');
-      galleryModal.setAttribute('aria-hidden', 'false');
-      lenis?.stop();
-    }
-  };
-
-  const closeLightbox = () => {
-    if (galleryModal) {
-      galleryModal.classList.remove('open');
-      galleryModal.setAttribute('aria-hidden', 'true');
-      lenis?.start();
-    }
-  };
-
-  document.querySelectorAll('.gallery-card[data-index]').forEach((card) => {
-    card.addEventListener('click', () => {
-      openLightbox(Number(card.dataset.index || 0));
-    });
-  });
-
-  lightboxClose?.addEventListener('click', closeLightbox);
-  lightboxPrev?.addEventListener('click', () => renderLightbox(activeGalleryIndex - 1));
-  lightboxNext?.addEventListener('click', () => renderLightbox(activeGalleryIndex + 1));
-  galleryModal?.addEventListener('click', (e) => {
-    if (e.target === galleryModal) closeLightbox();
-  });
-
-  /* ------------------------------------------------------------------------
-     9. Course Details Modal (Strictly 3 Core Programs)
+     8. Course Details Modal (Strictly 3 Core Programs)
      ------------------------------------------------------------------------ */
   const courseData = {
     hotel: {
@@ -495,7 +433,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-      closeLightbox();
       closeCourseModal();
       closeDrawer();
     }
